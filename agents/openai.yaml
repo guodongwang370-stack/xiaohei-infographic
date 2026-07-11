@@ -1,5 +1,5 @@
 interface:
-  display_name: "小黑信息图"
+  display_name: "栋哥小黑信息图"
   short_description: "把文章整理成小黑手绘风中文信息图"
   default_prompt: "Use $xiaohei-infographic to turn this article into a Xiaohei-style shareable infographic."
 policy:

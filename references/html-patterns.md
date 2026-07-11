@@ -103,7 +103,7 @@ Odd sections: illustration left. Even sections: add class `flip` → illustratio
 <p class="takeaway">收尾结论,<b>关键词</b>用金色强调。</p>
 <footer class="footer">
   <span>来源:作者 / 平台 / URL / 日期</span>
-  <span>xiaohei-infographic · 小黑信息图</span>
+  <span>栋哥小黑</span>
 </footer>
 ```
 

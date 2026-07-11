@@ -76,6 +76,7 @@ Copy `templates/composite-flow.html` to a working file. Then:
 - Fill header (eyebrow, `h1` with one orange `.accent` fragment, subtitle/source), thesis, each section's `h2` + points, takeaway, footer.
 - Point each section's `<img src>` at the `assets/<slug>/NN.png` you just generated.
 - Add **1–2 short handwritten-style annotations per section** as `.note` overlays (red = problem/result, orange = main path, blue = secondary). Position them at the image's edges via inline `left/right/top/bottom`. Keep them 2–8 characters.
+- Keep the default footer signature as `栋哥小黑`. Do not change it back to the skill name unless the user explicitly asks.
 - Odd sections: illustration on the left. Even sections: add class `flip` (illustration on the right). Alternation gives rhythm and avoids a grid feel.
 
 Keep it self-contained: no external dependencies, no CDN fonts, no fixed page height.
